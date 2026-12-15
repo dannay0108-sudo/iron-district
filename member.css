@@ -1,0 +1,309 @@
+/* Guest accounts and training journal. */
+.md-root {
+  padding-block: clamp(44px, 6vw, 98px);
+  overflow-wrap: anywhere;
+}
+.md-root > h1,
+.md-auth h1 {
+  font-size: clamp(44px, 6.7vw, 108px);
+  line-height: .96;
+  margin: 16px 0 30px;
+  text-wrap: balance;
+}
+.md-auth,
+.md-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 6vw, 100px);
+}
+.md-auth {
+  align-items: start;
+  min-height: 60vh;
+}
+.md-auth .muted, .md-block .muted {
+  max-width: 46ch;
+  margin-block: 16px 22px;
+  line-height: 1.65;
+}
+.md-auth-panel {
+  max-width: 490px;
+  padding: clamp(20px, 3.2vw, 48px);
+  background: #101010;
+  border-top: 2px solid #e8e8e8;
+}
+.md-auth-panel > .btn,
+.md-form > .btn {
+  width: 100%;
+}
+.md-auth-panel form + .btn {
+  margin-top: 14px;
+}
+.md-auth-panel > p:first-child {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+.md-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(16px, 3vw, 38px);
+  border-bottom: 1px solid var(--line, #333);
+  margin-bottom: clamp(24px, 3vw, 48px);
+}
+.md-nav a {
+  padding-block: 14px;
+  border-bottom: 2px solid transparent;
+  color: #b6b6b6;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 550;
+  text-decoration: none;
+  transition: color .18s, border-color .18s;
+}
+.md-nav a[aria-current], .md-nav a:hover {
+  color: #fff;
+  border-color: currentColor;
+}
+.md-nav a[aria-current] {
+  font-weight: 750;
+}
+.md-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 18px 0 34px;
+}
+.md-metrics div {
+  padding: clamp(10px, 1.6vw, 22px) 0;
+  border-top: 1px solid var(--line, #333);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.md-metrics dt {
+  color: #b6b6b6;
+  font-size: clamp(12px, 1.25vw, 15px);
+  line-height: 1.3;
+}
+.md-metrics dd {
+  margin: 10px 0 0;
+  font: 800 clamp(38px, 4.5vw, 66px)/1 var(--head);
+  font-variant-numeric: tabular-nums;
+}
+.md-block {
+  min-width: 0;
+  border-top: 1px solid var(--line, #333);
+  padding-block: 26px 36px;
+}
+.md-block .eyebrow {
+  margin-bottom: 16px;
+}
+.md-block h2 {
+  margin: 0 0 16px;
+  line-height: 1.05;
+  font-size: clamp(32px, 3.3vw, 52px);
+}
+.md-block h3 {
+  margin: 24px 0 12px;
+  font-size: clamp(22px, 2.4vw, 30px);
+  line-height: 1.15;
+}
+.md-block p {
+  line-height: 1.55;
+}
+.md-root .md-text-link, .md-tools button {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #e4e4e4;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  min-height: 44px;
+  font-size: 14px;
+  padding: 8px 0;
+  margin-right: 14px;
+}
+.md-auth-panel .md-text-link {
+  margin-top: 6px;
+}
+.md-root .md-fine {
+  color: #b1b1b1;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+.md-form {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.md-root label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #ddd;
+  min-width: 0;
+}
+.md-root :is(input, select, textarea) {
+  min-width: 0;
+  width: 100%;
+  font-size: 16px;
+  background: #151515;
+  color: #f2f2f2;
+  padding: 12px;
+  min-height: 48px;
+  border: 1px solid #686868;
+  color-scheme: dark;
+  border-radius: 2px;
+}
+.md-root textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+.md-root [hidden] {
+  display: none;
+}
+.md-root button {
+  cursor: pointer;
+}
+.md-root button:disabled {
+  opacity: .58;
+  cursor: default;
+}
+.md-root :is(input, select, textarea, button, a):focus-visible, .md-nav a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+.md-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.md-exercises, .md-history, .md-bars {
+  margin: 8px 0 18px;
+  padding: 0;
+  list-style: none;
+}
+.md-exercises li,
+.md-history li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  padding-block: 14px;
+  gap: 6px 12px;
+  font-size: 15px;
+}
+.md-exercises a, .md-history a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #696969;
+}
+.md-exercises a:hover, .md-history a:hover {
+  text-decoration-color: currentColor;
+}
+.md-exercises li span, .md-history li span {
+  color: #b6b6b6;
+}
+.md-history li strong {
+  display: block;
+  margin-block: 6px;
+}
+.md-history time {
+  color: #b1b1b1;
+  font-size: 13px;
+}
+.md-calendar-controls {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+}
+.md-calendar-controls h2 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(22px, 3vw, 38px);
+}
+.md-calendar-controls button {
+  color: #eee;
+  background: #171717;
+  border: 1px solid #555;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+}
+.md-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin: 20px 0;
+  font-size: clamp(12px, 1.35vw, 16px);
+  font-variant-numeric: tabular-nums;
+}
+.md-calendar b, .md-calendar time {
+  display: grid;
+  place-items: center;
+  min-height: clamp(36px, 3.3vw, 56px);
+  text-align: center;
+  color: #d3d3d3;
+  background: #171717;
+}
+.md-calendar b {
+  color: #aeaeae;
+  background: none;
+}
+.md-calendar .md-visited {
+  color: #111;
+  background: #e4e4e4;
+  font-weight: 650;
+}
+.md-calendar time[aria-current] {
+  outline: 1px dashed #eee;
+  outline-offset: 1px;
+}
+.md-bars li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding-block: 6px;
+  color: #ccc;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.md-bars span:nth-child(2) {
+  background: #2a2a2a;
+}
+.md-bars i {
+  display: block;
+  height: 8px;
+  background: #dfdfdf;
+}
+@media (max-width: 800px) {
+  .md-auth, .md-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .md-auth-panel {
+    margin-top: 14px;
+    max-width: none;
+  }
+  .md-metrics {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .md-nav a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 420px) {
+  .md-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .md-calendar {
+    gap: 3px;
+  }
+}

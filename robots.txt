@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /iron-district/dashboard/
+Sitemap: https://dannay0108-sudo.github.io/iron-district/sitemap.xml
