@@ -25,13 +25,13 @@
 <div role="status" id="storage-alert" class="wrap" hidden>Browser storage unavailable. New changes will last only in this tab.</div>
 <main id="main" tabindex="-1"><div class="wrap section lib-root"><nav class="lib-nav" aria-label="Training resources"><a href="training/" >Training programs</a><a href="exercises/" aria-current="page">Exercise library</a><a href="equipment/" >Equipment</a></nav><h1>Exercise library</h1>
     <form class="lib-filters lib-filters-exercises" id="library-filters" data-type="exercises" role="search" aria-label="Exercise library">
-      <label>Search exercises<input type="search" name="query" id="library-search" placeholder="Exercise or muscle" autocomplete="off"></label>
+      <label>Search exercises<input type="search" name="query" id="library-search" maxlength="120" placeholder="Exercise or muscle" autocomplete="off"></label>
       <label>Muscle group<select name="muscle" id="filter-muscle">
-    <option value="">All</option><option>Chest</option><option>Back</option><option>Shoulders</option><option>Full Body</option><option>Hamstrings</option><option>Biceps</option><option>Triceps</option><option>Quadriceps</option><option>Glutes</option><option>Calves</option><option>Core</option>
+    <option value="">All</option><option value="Chest">Chest</option><option value="Back">Back</option><option value="Shoulders">Shoulders</option><option value="Full Body">Full Body</option><option value="Hamstrings">Hamstrings</option><option value="Biceps">Biceps</option><option value="Triceps">Triceps</option><option value="Quadriceps">Quadriceps</option><option value="Glutes">Glutes</option><option value="Calves">Calves</option><option value="Core">Core</option>
   </select></label><label>Equipment<select name="gear" id="filter-gear">
-    <option value="">All</option><option>Barbell</option><option>Dumbbells</option><option>Strength Machines</option><option>Cable Machines</option><option>Bodyweight</option><option>Cardio Equipment</option><option>Resistance Bands</option><option>Kettlebells</option>
+    <option value="">All</option><option value="Barbell">Barbell</option><option value="Dumbbells">Dumbbells</option><option value="Strength Machines">Strength Machines</option><option value="Cable Machines">Cable Machines</option><option value="Bodyweight">Bodyweight</option><option value="Cardio Equipment">Cardio Equipment</option><option value="Resistance Bands">Resistance Bands</option><option value="Kettlebells">Kettlebells</option>
   </select></label><label>Difficulty<select name="level" id="filter-level">
-    <option value="">All</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option>
+    <option value="">All</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option>
   </select></label><button id="library-clear" class="lib-plain" type="reset">Clear filters</button>
     </form>
     <p id="library-count" class="lib-count" role="status">50 results</p>

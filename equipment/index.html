@@ -25,9 +25,9 @@
 <div role="status" id="storage-alert" class="wrap" hidden>Browser storage unavailable. New changes will last only in this tab.</div>
 <main id="main" tabindex="-1"><div class="wrap section lib-root"><nav class="lib-nav" aria-label="Training resources"><a href="training/" >Training programs</a><a href="exercises/" >Exercise library</a><a href="equipment/" aria-current="page">Equipment</a></nav><h1>Equipment</h1>
     <form class="lib-filters lib-filters-equipment" id="library-filters" data-type="equipment" role="search" aria-label="Equipment">
-      <label>Search equipment<input type="search" name="query" id="library-search" placeholder="Equipment or muscle" autocomplete="off"></label>
+      <label>Search equipment<input type="search" name="query" id="library-search" maxlength="120" placeholder="Equipment or muscle" autocomplete="off"></label>
       <label>Equipment category<select name="category" id="filter-category">
-    <option value="">All</option><option>Free Weights</option><option>Strength Machines</option><option>Cable Systems</option><option>Functional Training</option><option>Cardio</option>
+    <option value="">All</option><option value="Free Weights">Free Weights</option><option value="Strength Machines">Strength Machines</option><option value="Cable Systems">Cable Systems</option><option value="Functional Training">Functional Training</option><option value="Cardio">Cardio</option>
   </select></label><button id="library-clear" class="lib-plain" type="reset">Clear filters</button>
     </form>
     <p id="library-count" class="lib-count" role="status">27 results</p>
