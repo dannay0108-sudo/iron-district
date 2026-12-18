@@ -57,3 +57,75 @@
 .sonya-top{background:linear-gradient(115deg,#361617,#191919 70%)}
 .sonya-top small,.sonya-options button,.sonya-action,#sonya a{color:#ffbcb7;border-color:#804441}
 @media(max-width:480px){.weight-viewer button{padding-inline:5px;font-size:12px}#turn-weight svg{display:none}.weight-controls{left:0}#turn-weight{right:0}}
+
+.ox-gear{width:44px;height:44px;display:grid;place-items:center}
+.ox-gear:hover,.ox-gear:focus-visible{color:var(--accent)}
+.account{gap:12px}
+.ox-settings{max-width:660px}
+.ox-settings select,.ox-settings input{font-size:16px}
+.toggle{display:flex!important;gap:12px;align-items:center;margin-top:24px;cursor:pointer}
+.toggle input{appearance:none;position:relative;width:46px!important;height:26px!important;border-radius:20px;margin:0;padding:0}
+.toggle input:before{content:'';position:absolute;left:3px;top:3px;width:18px;height:18px;background:white;border-radius:50%;transition:transform .18s}
+.toggle input:checked{background:#a51a25}
+.toggle input:checked:before{transform:translateX(20px)}
+.ox-badge,.rank-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ox-badge{width:fit-content;padding:12px 0;font-size:13px}
+.ox-badge b,.rank-line strong{color:var(--accent)}
+.ox-badge progress,#journey progress{height:8px;accent-color:var(--accent);border:0;border-radius:9px;overflow:hidden;background:#3c383a}
+progress::-webkit-progress-bar{background:#38383d}
+progress::-webkit-progress-value{background:linear-gradient(90deg,#ff4545,#ff9070)}
+.ox-badge progress{width:70px}
+.rank-line{justify-content:space-between}
+#journey{background:radial-gradient(ellipse at 98% 0%,#43191c,transparent 58%),#141415}
+#journey progress{width:100%;display:block}
+.quests{display:grid;gap:9px;margin:15px 0}
+.quests :is(a,button){display:flex;justify-content:space-between;align-items:center;text-align:left;gap:10px;padding:14px!important;font-size:16px!important;background:#222227!important;border:1px solid #444;border-radius:7px;min-height:54px}
+.quests b{color:#7ee9bc;flex-shrink:0}
+#journey summary{padding:10px 0}
+#journey output{display:block;color:#9beac9;padding:12px 0}
+#journey button,#mail-panel button{margin:6px 0}
+#play:not(:empty){border-left:3px solid var(--accent);padding:16px;margin-block:16px;animation:ox-in .25s ease}
+#play button:disabled{opacity:.42}
+#play h3{font-size:30px}
+#weekly fieldset label,.ox-row label:has([data-done]){padding:6px 10px;margin:4px;border-radius:8px;border:1px solid #48484b}
+#weekly label:has(input:checked){background:#14362a;color:#a8ffdb;border-color:#49d89b}
+#weekly input:checked{accent-color:#49d89b;animation:ox-pop .28s ease}
+@keyframes ox-pop{50%{transform:scale(1.25)}}
+.still *,.still *::before,.still *::after{animation:none!important;transition:none!important}
+:lang(ru) h1,:lang(ru) h2,:lang(ru) h3,:lang(ru) .ox-links strong{font-family:Arial,sans-serif;font-weight:900;overflow-wrap:anywhere;letter-spacing:-.045em}
+html[lang=ru] .ox-home h1{font-size:clamp(34px,5vw,86px)}
+html[lang=ru] .ox-links strong{font-size:clamp(17px,1.8vw,33px)}
+html[lang=ru] h1{font-size:clamp(30px,5vw,76px)}
+html[lang=ru] .ox-page h2{font-size:clamp(23px,3vw,39px)}
+@media(max-width:1250px){.account .btn{display:none}#main-nav{gap:14px}.top-inner{gap:8px}}
+@media(max-width:1050px){.account>a:first-child{display:none}.account{gap:2px}.brand{font-size:21px}}
+@media(max-width:920px){#main-nav.open{gap:0}.ox-links strong{overflow-wrap:anywhere}.ox-links svg{display:none}}
+@media(max-width:500px){.ox-row .btn{font-size:11px;padding-inline:9px}.ox-row .btn svg{display:none}.ox-badge{gap:8px}.ox-page .ox-card{padding:14px}.ox-home h1{overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){#weekly input:checked,#play:not(:empty){animation:none}}
+
+#jump{width:auto;margin:0}
+#week-days:has(button:nth-child(8)) button{padding:1px 0;line-height:1.15}
+#week-days .outside{opacity:.55}
+.session-clock{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.session-clock time,.session-clock span{font-variant-numeric:tabular-nums;font-weight:650;font-size:19px;color:#ff958e}
+#weekly button[data-mode][aria-pressed=true]{background:#4b2224;color:white}
+
+.motion-demo{border:1px solid #444;border-radius:16px;background:radial-gradient(ellipse at 42% 44%,#3e2525,#141417 72%);padding:14px;min-width:0}
+.motion-demo canvas{width:100%;display:block}
+.motion-demo>div{display:flex;gap:6px;flex-wrap:wrap}
+.motion-demo button{font-size:14px;min-height:44px;padding:8px 13px;border:1px solid #666;background:#19191c;border-radius:8px}
+.motion-demo button[aria-pressed=true],.motion-demo button:first-child{background:var(--accent);color:black}
+.motion-demo input{padding:0;accent-color:var(--accent);margin:0}
+.motion-demo small{color:#ccc}
+.ox-page #journey .quests a{display:flex;color:#f8f8f8;margin:0}
+
+.sets-meter{width:100%;height:7px;accent-color:#49d89b}
+.sets-meter::-webkit-progress-value{background:#49d89b}
+.record{margin-top:12px}
+.record summary{padding:10px 0;font-size:14px;color:#ffbcb7}
+.record>div{display:grid;grid-template-columns:30px minmax(0,1.3fr) minmax(0,1fr);align-items:end;gap:6px;padding:8px 0}
+#weekly .record label{display:block;min-width:0;border:none;padding:0;margin:0;font-size:12px}
+.record input{padding:6px}
+.record b{padding-bottom:10px}
+#weekly fieldset{min-inline-size:0}
+html[lang=ru] .ox-home h1{line-height:1.04}
