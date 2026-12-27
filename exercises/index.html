@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <base href="../"><title>Exercise library | ONYX SPORT</title>
-<meta name="description" content="Browse 62 exercises with setup, technique, breathing and alternatives.">
+<meta name="description" content="Browse 68 exercises with setup, technique, breathing and alternatives.">
 <meta name="theme-color" content="#080808">
 
 <link rel="canonical" href="https://dannay0108-sudo.github.io/iron-district/exercises/">
@@ -10,7 +10,7 @@
 <meta property="og:site_name" content="ONYX SPORT"><meta property="og:image:alt" content="Strength equipment on the ONYX SPORT training floor">
 <meta property="og:url" content="https://dannay0108-sudo.github.io/iron-district/exercises/">
 
-<meta property="og:description" content="Browse 62 exercises with setup, technique, breathing and alternatives."><meta property="og:image" content="https://dannay0108-sudo.github.io/iron-district/media/floor.webp">
+<meta property="og:description" content="Browse 68 exercises with setup, technique, breathing and alternatives."><meta property="og:image" content="https://dannay0108-sudo.github.io/iron-district/media/floor.webp">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="library.css">
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="onyx.css">
 <script src="app.js" defer></script></head>
 <body data-path="/exercises"><a class="skip" href="#main">Skip to content</a>
-<header id="top"><div class="wrap top-inner"><a href="./" class="brand" aria-label="ONYX SPORT home"><svg aria-hidden="true" viewBox="0 0 58 38" fill="currentColor"><path d="M10 1h35L33 13H16v12h17L22 37H4V7zm42 0v30l-6 6H28l12-12V13z"/></svg>ONYX SPORT</a><nav aria-label="Main" id="main-nav"><a class="" href="training/">Training</a><a class="active" href="exercises/">Library</a><a class="" href="anatomy/">Anatomy</a><a class="" href="planner/">Planner</a><a class="" href="progress/">Progress</a><a class="onlymobile" href="login/">Profile</a></nav>
+<header id="top"><div class="wrap top-inner"><a href="./" class="brand" aria-label="ONYX SPORT home"><svg aria-hidden="true" viewBox="0 0 58 38" fill="currentColor"><path d="M10 1h35L33 13H16v12h17L22 37H4V7zm42 0v30l-6 6H28l12-12V13z"/></svg>ONYX SPORT</a><nav aria-label="Main" id="main-nav"><a class="" href="training/">Training</a><a class="active" href="exercises/">Library</a><a class="" href="anatomy/">Anatomy</a><a class="" href="planner/">Planner</a><a class="" href="challenges/">Challenges</a><a class="" href="progress/">Streak</a><a class="onlymobile" href="login/">Profile</a></nav>
  <div class="account"><a href="login/">Profile</a>
  <a class="btn " href="planner/">Plan workout <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
  <a class="ox-gear" href="settings/" aria-label="Settings" title="Settings"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M10 2h4l.7 2.8 2 .9 2.7-1 2 3.5-2.1 2v3.6l2.1 2-2 3.5-2.7-1-2 .9L14 22h-4l-.7-2.8-2-.9-2.7 1-2-3.5 2.1-2v-3.6l-2.1-2 2-3.5 2.7 1 2-.9z"/></svg></a><button id="menu" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20M2 16h20"/></svg></button></div></div></header>
@@ -26,7 +26,7 @@
 <main id="main" tabindex="-1"><div class="wrap section lib-root"><nav class="lib-nav" aria-label="Training resources"><a href="training/" >Training programs</a><a href="exercises/" aria-current="page">Exercise library</a><a href="equipment/" >Equipment</a></nav><h1>Exercise library</h1>
     <form class="lib-filters lib-filters-exercises" id="library-filters" data-type="exercises" role="search" aria-label="Exercise library">
       <label>Search exercises<input type="search" name="query" id="library-search" maxlength="120" placeholder="Exercise or muscle" autocomplete="off"></label>
-      <label>Muscle group<select name="muscle" id="filter-muscle">
+      <label>Training type<select name="zone" id="filter-zone"><option value="">All</option><option value="free">Free weights</option><option value="machine">Machines</option><option value="home">Home</option></select></label><label>Muscle group<select name="muscle" id="filter-muscle">
     <option value="">All</option><option value="Chest">Chest</option><option value="Back">Back</option><option value="Shoulders">Shoulders</option><option value="Full Body">Full Body</option><option value="Hamstrings">Hamstrings</option><option value="Biceps">Biceps</option><option value="Triceps">Triceps</option><option value="Quadriceps">Quadriceps</option><option value="Glutes">Glutes</option><option value="Calves">Calves</option><option value="Core">Core</option>
   </select></label><label>Equipment<select name="gear" id="filter-gear">
     <option value="">All</option><option value="Barbell">Barbell</option><option value="Dumbbells">Dumbbells</option><option value="Strength Machines">Strength Machines</option><option value="Cable Machines">Cable Machines</option><option value="Bodyweight">Bodyweight</option><option value="Cardio Equipment">Cardio Equipment</option><option value="Resistance Bands">Resistance Bands</option><option value="Kettlebells">Kettlebells</option>
@@ -34,254 +34,278 @@
     <option value="">All</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option>
   </select></label><button id="library-clear" class="lib-plain" type="reset">Clear filters</button>
     </form>
-    <p id="library-count" class="lib-count" role="status">62 results</p>
+    <p id="library-count" class="lib-count" role="status">68 results</p>
     <div id="library-results" class="lib-grid"><a class="lib-tile" href="exercises/barbell-bench-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/barbell-bench-press.webp" width="1080" height="720" alt="Movement reference for Barbell Bench Press"></div>
-      <h2>Barbell Bench Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="barbell-bench-press"></canvas></div>
+      <h2>Barbell Bench Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Barbell · Intermediate</p>
     </a><a class="lib-tile" href="exercises/incline-dumbbell-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/incline-dumbbell-press.webp" width="1080" height="720" alt="Movement reference for Incline Dumbbell Press"></div>
-      <h2>Incline Dumbbell Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="incline-dumbbell-press"></canvas></div>
+      <h2>Incline Dumbbell Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Dumbbells · Intermediate</p>
     </a><a class="lib-tile" href="exercises/chest-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/chest-press.webp" width="1080" height="720" alt="Movement reference for Chest Press"></div>
-      <h2>Chest Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="chest-press"></canvas></div>
+      <h2>Chest Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/cable-fly/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/cable-fly.webp" width="1080" height="720" alt="Movement reference for Cable Fly"></div>
-      <h2>Cable Fly</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="cable-fly"></canvas></div>
+      <h2>Cable Fly</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Cable Machines · Intermediate</p>
     </a><a class="lib-tile" href="exercises/push-up/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/push-up.webp" width="1080" height="720" alt="Movement reference for Push-Up"></div>
-      <h2>Push-Up</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="push-up"></canvas></div>
+      <h2>Push-Up</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/pull-up/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/pull-up.webp" width="1080" height="720" alt="Movement reference for Pull-Up"></div>
-      <h2>Pull-Up</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="pull-up"></canvas></div>
+      <h2>Pull-Up</h2><small class="ox-link">▶ Motion guide</small>
       <p>Back · Bodyweight · Advanced</p>
     </a><a class="lib-tile" href="exercises/lat-pulldown/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/lat-pulldown.webp" width="1080" height="720" alt="Movement reference for Lat Pulldown"></div>
-      <h2>Lat Pulldown</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="lat-pulldown"></canvas></div>
+      <h2>Lat Pulldown</h2><small class="ox-link">▶ Motion guide</small>
       <p>Back · Cable Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/barbell-row/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/barbell-row.webp" width="1080" height="720" alt="Movement reference for Barbell Row"></div>
-      <h2>Barbell Row</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="barbell-row"></canvas></div>
+      <h2>Barbell Row</h2><small class="ox-link">▶ Motion guide</small>
       <p>Back · Barbell · Advanced</p>
     </a><a class="lib-tile" href="exercises/seated-cable-row/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/seated-cable-row.webp" width="1080" height="720" alt="Movement reference for Seated Cable Row"></div>
-      <h2>Seated Cable Row</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="seated-cable-row"></canvas></div>
+      <h2>Seated Cable Row</h2><small class="ox-link">▶ Motion guide</small>
       <p>Back · Cable Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/dumbbell-row/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/dumbbell-row.webp" width="1080" height="720" alt="Movement reference for Dumbbell Row"></div>
-      <h2>Dumbbell Row</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="dumbbell-row"></canvas></div>
+      <h2>Dumbbell Row</h2><small class="ox-link">▶ Motion guide</small>
       <p>Back · Dumbbells · Intermediate</p>
     </a><a class="lib-tile" href="exercises/face-pull/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/face-pull.webp" width="1080" height="720" alt="Movement reference for Face Pull"></div>
-      <h2>Face Pull</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="face-pull"></canvas></div>
+      <h2>Face Pull</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Cable Machines · Intermediate</p>
     </a><a class="lib-tile" href="exercises/deadlift/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/deadlift.webp" width="1080" height="720" alt="Movement reference for Deadlift"></div>
-      <h2>Deadlift</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="deadlift"></canvas></div>
+      <h2>Deadlift</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Barbell · Advanced</p>
     </a><a class="lib-tile" href="exercises/romanian-deadlift/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/romanian-deadlift.webp" width="1080" height="720" alt="Movement reference for Romanian Deadlift"></div>
-      <h2>Romanian Deadlift</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="romanian-deadlift"></canvas></div>
+      <h2>Romanian Deadlift</h2><small class="ox-link">▶ Motion guide</small>
       <p>Hamstrings · Barbell · Intermediate</p>
     </a><a class="lib-tile" href="exercises/overhead-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/overhead-press.webp" width="1080" height="720" alt="Movement reference for Overhead Press"></div>
-      <h2>Overhead Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="overhead-press"></canvas></div>
+      <h2>Overhead Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Barbell · Intermediate</p>
     </a><a class="lib-tile" href="exercises/dumbbell-shoulder-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/dumbbell-shoulder-press.webp" width="1080" height="720" alt="Movement reference for Dumbbell Shoulder Press"></div>
-      <h2>Dumbbell Shoulder Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="dumbbell-shoulder-press"></canvas></div>
+      <h2>Dumbbell Shoulder Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Dumbbells · Intermediate</p>
     </a><a class="lib-tile" href="exercises/lateral-raise/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/lateral-raise.webp" width="1080" height="720" alt="Movement reference for Lateral Raise"></div>
-      <h2>Lateral Raise</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="lateral-raise"></canvas></div>
+      <h2>Lateral Raise</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Dumbbells · Beginner</p>
     </a><a class="lib-tile" href="exercises/reverse-fly/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/reverse-fly.webp" width="1080" height="720" alt="Movement reference for Reverse Fly"></div>
-      <h2>Reverse Fly</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="reverse-fly"></canvas></div>
+      <h2>Reverse Fly</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Dumbbells · Intermediate</p>
     </a><a class="lib-tile" href="exercises/barbell-curl/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/barbell-curl.webp" width="1080" height="720" alt="Movement reference for Barbell Curl"></div>
-      <h2>Barbell Curl</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="barbell-curl"></canvas></div>
+      <h2>Barbell Curl</h2><small class="ox-link">▶ Motion guide</small>
       <p>Biceps · Barbell · Intermediate</p>
     </a><a class="lib-tile" href="exercises/dumbbell-curl/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/dumbbell-curl.webp" width="1080" height="720" alt="Movement reference for Dumbbell Curl"></div>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="dumbbell-curl"></canvas></div>
       <h2>Dumbbell Curl</h2><small class="ox-link">▶ Motion guide</small>
       <p>Biceps · Dumbbells · Beginner</p>
     </a><a class="lib-tile" href="exercises/hammer-curl/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/hammer-curl.webp" width="1080" height="720" alt="Movement reference for Hammer Curl"></div>
-      <h2>Hammer Curl</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="hammer-curl"></canvas></div>
+      <h2>Hammer Curl</h2><small class="ox-link">▶ Motion guide</small>
       <p>Biceps · Dumbbells · Beginner</p>
     </a><a class="lib-tile" href="exercises/preacher-curl/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/preacher-curl.webp" width="1080" height="720" alt="Movement reference for Preacher Curl"></div>
-      <h2>Preacher Curl</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="preacher-curl"></canvas></div>
+      <h2>Preacher Curl</h2><small class="ox-link">▶ Motion guide</small>
       <p>Biceps · Dumbbells · Intermediate</p>
     </a><a class="lib-tile" href="exercises/triceps-pushdown/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/triceps-pushdown.webp" width="1080" height="720" alt="Movement reference for Triceps Pushdown"></div>
-      <h2>Triceps Pushdown</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="triceps-pushdown"></canvas></div>
+      <h2>Triceps Pushdown</h2><small class="ox-link">▶ Motion guide</small>
       <p>Triceps · Cable Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/overhead-triceps-extension/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/overhead-triceps-extension.webp" width="1080" height="720" alt="Movement reference for Overhead Triceps Extension"></div>
-      <h2>Overhead Triceps Extension</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="overhead-triceps-extension"></canvas></div>
+      <h2>Overhead Triceps Extension</h2><small class="ox-link">▶ Motion guide</small>
       <p>Triceps · Dumbbells · Intermediate</p>
     </a><a class="lib-tile" href="exercises/assisted-dip/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/assisted-dip.webp" width="1080" height="720" alt="Movement reference for Assisted Dip"></div>
-      <h2>Assisted Dip</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="assisted-dip"></canvas></div>
+      <h2>Assisted Dip</h2><small class="ox-link">▶ Motion guide</small>
       <p>Triceps · Strength Machines · Intermediate</p>
     </a><a class="lib-tile" href="exercises/barbell-squat/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/barbell-squat.webp" width="1080" height="720" alt="Movement reference for Barbell Squat"></div>
-      <h2>Barbell Squat</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="barbell-squat"></canvas></div>
+      <h2>Barbell Squat</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Barbell · Advanced</p>
     </a><a class="lib-tile" href="exercises/goblet-squat/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/goblet-squat.webp" width="1080" height="720" alt="Movement reference for Goblet Squat"></div>
-      <h2>Goblet Squat</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="goblet-squat"></canvas></div>
+      <h2>Goblet Squat</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Dumbbells · Beginner</p>
     </a><a class="lib-tile" href="exercises/leg-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/leg-press.webp" width="1080" height="720" alt="Movement reference for Leg Press"></div>
-      <h2>Leg Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="leg-press"></canvas></div>
+      <h2>Leg Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/hack-squat/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/hack-squat.webp" width="1080" height="720" alt="Movement reference for Hack Squat"></div>
-      <h2>Hack Squat</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="hack-squat"></canvas></div>
+      <h2>Hack Squat</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Strength Machines · Intermediate</p>
     </a><a class="lib-tile" href="exercises/bulgarian-split-squat/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/bulgarian-split-squat.webp" width="1080" height="720" alt="Movement reference for Bulgarian Split Squat"></div>
-      <h2>Bulgarian Split Squat</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="bulgarian-split-squat"></canvas></div>
+      <h2>Bulgarian Split Squat</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Bodyweight · Intermediate</p>
     </a><a class="lib-tile" href="exercises/walking-lunge/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/walking-lunge.webp" width="1080" height="720" alt="Movement reference for Walking Lunge"></div>
-      <h2>Walking Lunge</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="walking-lunge"></canvas></div>
+      <h2>Walking Lunge</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Bodyweight · Intermediate</p>
     </a><a class="lib-tile" href="exercises/leg-extension/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/leg-extension.webp" width="1080" height="720" alt="Movement reference for Leg Extension"></div>
-      <h2>Leg Extension</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="leg-extension"></canvas></div>
+      <h2>Leg Extension</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/leg-curl/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/leg-curl.webp" width="1080" height="720" alt="Movement reference for Leg Curl"></div>
-      <h2>Leg Curl</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="leg-curl"></canvas></div>
+      <h2>Leg Curl</h2><small class="ox-link">▶ Motion guide</small>
       <p>Hamstrings · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/hip-thrust/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/hip-thrust.webp" width="1080" height="720" alt="Movement reference for Hip Thrust"></div>
-      <h2>Hip Thrust</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="hip-thrust"></canvas></div>
+      <h2>Hip Thrust</h2><small class="ox-link">▶ Motion guide</small>
       <p>Glutes · Barbell · Intermediate</p>
     </a><a class="lib-tile" href="exercises/glute-bridge/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/glute-bridge.webp" width="1080" height="720" alt="Movement reference for Glute Bridge"></div>
-      <h2>Glute Bridge</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="glute-bridge"></canvas></div>
+      <h2>Glute Bridge</h2><small class="ox-link">▶ Motion guide</small>
       <p>Glutes · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/standing-calf-raise/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/standing-calf-raise.webp" width="1080" height="720" alt="Movement reference for Standing Calf Raise"></div>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="standing-calf-raise"></canvas></div>
       <h2>Standing Calf Raise</h2><small class="ox-link">▶ Motion guide</small>
       <p>Calves · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/seated-calf-raise/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/seated-calf-raise.webp" width="1080" height="720" alt="Movement reference for Seated Calf Raise"></div>
-      <h2>Seated Calf Raise</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="seated-calf-raise"></canvas></div>
+      <h2>Seated Calf Raise</h2><small class="ox-link">▶ Motion guide</small>
       <p>Calves · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/plank/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/plank.webp" width="1080" height="720" alt="Movement reference for Plank"></div>
-      <h2>Plank</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="plank"></canvas></div>
+      <h2>Plank</h2><small class="ox-link">▶ Motion guide</small>
       <p>Core · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/hanging-knee-raise/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/hanging-knee-raise.webp" width="1080" height="720" alt="Movement reference for Hanging Knee Raise"></div>
-      <h2>Hanging Knee Raise</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="hanging-knee-raise"></canvas></div>
+      <h2>Hanging Knee Raise</h2><small class="ox-link">▶ Motion guide</small>
       <p>Core · Bodyweight · Advanced</p>
     </a><a class="lib-tile" href="exercises/cable-crunch/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/cable-crunch.webp" width="1080" height="720" alt="Movement reference for Cable Crunch"></div>
-      <h2>Cable Crunch</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="cable-crunch"></canvas></div>
+      <h2>Cable Crunch</h2><small class="ox-link">▶ Motion guide</small>
       <p>Core · Cable Machines · Intermediate</p>
     </a><a class="lib-tile" href="exercises/pallof-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/pallof-press.webp" width="1080" height="720" alt="Movement reference for Pallof Press"></div>
-      <h2>Pallof Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="pallof-press"></canvas></div>
+      <h2>Pallof Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Core · Cable Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/machine-shoulder-press/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/machine-shoulder-press.webp" width="1080" height="720" alt="Movement reference for Machine Shoulder Press"></div>
-      <h2>Machine Shoulder Press</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="machine-shoulder-press"></canvas></div>
+      <h2>Machine Shoulder Press</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/pec-deck-fly/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/pec-deck-fly.webp" width="1080" height="720" alt="Movement reference for Pec Deck Fly"></div>
-      <h2>Pec Deck Fly</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="pec-deck-fly"></canvas></div>
+      <h2>Pec Deck Fly</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Strength Machines · Beginner</p>
     </a><a class="lib-tile" href="exercises/treadmill-walk/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/treadmill-walk.webp" width="1080" height="720" alt="Movement reference for Treadmill Walk"></div>
-      <h2>Treadmill Walk</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="treadmill-walk"></canvas></div>
+      <h2>Treadmill Walk</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Cardio Equipment · Beginner</p>
     </a><a class="lib-tile" href="exercises/stationary-cycling/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/stationary-cycling.webp" width="1080" height="720" alt="Movement reference for Stationary Cycling"></div>
-      <h2>Stationary Cycling</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="stationary-cycling"></canvas></div>
+      <h2>Stationary Cycling</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Cardio Equipment · Beginner</p>
     </a><a class="lib-tile" href="exercises/rowing-ergometer/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/rowing-ergometer.webp" width="1080" height="720" alt="Movement reference for Rowing Ergometer"></div>
-      <h2>Rowing Ergometer</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="rowing-ergometer"></canvas></div>
+      <h2>Rowing Ergometer</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Cardio Equipment · Intermediate</p>
     </a><a class="lib-tile" href="exercises/elliptical-stride/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/elliptical-stride.webp" width="1080" height="720" alt="Movement reference for Elliptical Stride"></div>
-      <h2>Elliptical Stride</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="elliptical-stride"></canvas></div>
+      <h2>Elliptical Stride</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Cardio Equipment · Beginner</p>
     </a><a class="lib-tile" href="exercises/stair-climb/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/stair-climb.webp" width="1080" height="720" alt="Movement reference for Stair Climb"></div>
-      <h2>Stair Climb</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="stair-climb"></canvas></div>
+      <h2>Stair Climb</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Cardio Equipment · Intermediate</p>
     </a><a class="lib-tile" href="exercises/band-pull-apart/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/band-pull-apart.webp" width="1080" height="720" alt="Movement reference for Band Pull-Apart"></div>
-      <h2>Band Pull-Apart</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="band-pull-apart"></canvas></div>
+      <h2>Band Pull-Apart</h2><small class="ox-link">▶ Motion guide</small>
       <p>Shoulders · Resistance Bands · Beginner</p>
     </a><a class="lib-tile" href="exercises/kettlebell-deadlift/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/kettlebell-deadlift.webp" width="1080" height="720" alt="Movement reference for Kettlebell Deadlift"></div>
-      <h2>Kettlebell Deadlift</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="kettlebell-deadlift"></canvas></div>
+      <h2>Kettlebell Deadlift</h2><small class="ox-link">▶ Motion guide</small>
       <p>Glutes · Kettlebells · Beginner</p>
     </a><a class="lib-tile" href="exercises/smith-machine-squat/">
-      <div class="lib-plate"><img loading="lazy" decoding="async" src="media/library/smith-machine-squat.webp" width="1080" height="720" alt="Movement reference for Smith Machine Squat"></div>
-      <h2>Smith Machine Squat</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="smith-machine-squat"></canvas></div>
+      <h2>Smith Machine Squat</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Strength Machines · Intermediate</p>
+    </a><a class="lib-tile" href="exercises/cable-lateral-raise/">
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="cable-lateral-raise"></canvas></div>
+      <h2>Cable Lateral Raise</h2><small class="ox-link">▶ Motion guide</small>
+      <p>Shoulders · Cable Machines · Beginner</p>
+    </a><a class="lib-tile" href="exercises/cable-crossover/">
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="cable-crossover"></canvas></div>
+      <h2>Cable Crossover</h2><small class="ox-link">▶ Motion guide</small>
+      <p>Chest · Cable Machines · Intermediate</p>
+    </a><a class="lib-tile" href="exercises/dumbbell-front-raise/">
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="dumbbell-front-raise"></canvas></div>
+      <h2>Dumbbell Front Raise</h2><small class="ox-link">▶ Motion guide</small>
+      <p>Shoulders · Dumbbells · Beginner</p>
+    </a><a class="lib-tile" href="exercises/cable-rear-delt-fly/">
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="cable-rear-delt-fly"></canvas></div>
+      <h2>Cable Rear Delt Fly</h2><small class="ox-link">▶ Motion guide</small>
+      <p>Shoulders · Cable Machines · Intermediate</p>
+    </a><a class="lib-tile" href="exercises/incline-dumbbell-curl/">
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="incline-dumbbell-curl"></canvas></div>
+      <h2>Incline Dumbbell Curl</h2><small class="ox-link">▶ Motion guide</small>
+      <p>Biceps · Dumbbells · Beginner</p>
+    </a><a class="lib-tile" href="exercises/cable-curl/">
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="cable-curl"></canvas></div>
+      <h2>Cable Curl</h2><small class="ox-link">▶ Motion guide</small>
+      <p>Biceps · Cable Machines · Intermediate</p>
     </a><a class="lib-tile" href="exercises/sit-to-stand/">
-      <div class="lib-plate"><span class="ox-guide">Quadriceps · Home guide</span></div>
-      <h2>Sit to Stand</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="sit-to-stand"></canvas></div>
+      <h2>Sit to Stand</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/supported-mini-squat/">
-      <div class="lib-plate"><span class="ox-guide">Quadriceps · Home guide</span></div>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="supported-mini-squat"></canvas></div>
       <h2>Supported Mini Squat</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/side-leg-lift/">
-      <div class="lib-plate"><span class="ox-guide">Glutes · Home guide</span></div>
-      <h2>Side Leg Lift</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="side-leg-lift"></canvas></div>
+      <h2>Side Leg Lift</h2><small class="ox-link">▶ Motion guide</small>
       <p>Glutes · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/standing-hip-extension/">
-      <div class="lib-plate"><span class="ox-guide">Glutes · Home guide</span></div>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="standing-hip-extension"></canvas></div>
       <h2>Standing Hip Extension</h2><small class="ox-link">▶ Motion guide</small>
       <p>Glutes · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/wall-push-up/">
-      <div class="lib-plate"><span class="ox-guide">Chest · Home guide</span></div>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="wall-push-up"></canvas></div>
       <h2>Wall Push-Up</h2><small class="ox-link">▶ Motion guide</small>
       <p>Chest · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/side-step/">
-      <div class="lib-plate"><span class="ox-guide">Full Body · Home guide</span></div>
-      <h2>Side Step</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="side-step"></canvas></div>
+      <h2>Side Step</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/heel-to-toe-walk/">
-      <div class="lib-plate"><span class="ox-guide">Full Body · Home guide</span></div>
-      <h2>Heel to Toe Walk</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="heel-to-toe-walk"></canvas></div>
+      <h2>Heel to Toe Walk</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/single-leg-balance/">
-      <div class="lib-plate"><span class="ox-guide">Full Body · Home guide</span></div>
-      <h2>Single Leg Balance</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="single-leg-balance"></canvas></div>
+      <h2>Single Leg Balance</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/low-step-up/">
-      <div class="lib-plate"><span class="ox-guide">Quadriceps · Home guide</span></div>
-      <h2>Low Step-Up</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="low-step-up"></canvas></div>
+      <h2>Low Step-Up</h2><small class="ox-link">▶ Motion guide</small>
       <p>Quadriceps · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/seated-trunk-turn/">
-      <div class="lib-plate"><span class="ox-guide">Core · Home guide</span></div>
-      <h2>Seated Trunk Turn</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="seated-trunk-turn"></canvas></div>
+      <h2>Seated Trunk Turn</h2><small class="ox-link">▶ Motion guide</small>
       <p>Core · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/seated-march/">
-      <div class="lib-plate"><span class="ox-guide">Full Body · Home guide</span></div>
-      <h2>Seated March</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="seated-march"></canvas></div>
+      <h2>Seated March</h2><small class="ox-link">▶ Motion guide</small>
       <p>Full Body · Bodyweight · Beginner</p>
     </a><a class="lib-tile" href="exercises/seated-ankle-flex/">
-      <div class="lib-plate"><span class="ox-guide">Calves · Home guide</span></div>
-      <h2>Seated Ankle Flex</h2>
+      <div class="lib-plate"><canvas width="840" height="580" style="width:100%;height:100%;object-fit:contain" aria-hidden="true" data-preview="seated-ankle-flex"></canvas></div>
+      <h2>Seated Ankle Flex</h2><small class="ox-link">▶ Motion guide</small>
       <p>Calves · Bodyweight · Beginner</p>
     </a></div>
     <details class="lib-sources"><summary>Training references</summary>
